@@ -30,5 +30,3 @@ This repository contains two macro pitches I built at CapitOx Macro Fund and pit
 
 
 Since, I have spun off a commodities focused fund from the macro fund, which I will direct simultaneously while remaining a PM at the Macro Fund.
-Both trades came down to what a central bank could or could not do. 
-I would love to do the Fixed Income & Macro Central Bank Challenge because I want to make that policy call myself and then defend it to rates and macro traders.
